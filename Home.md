@@ -1,6 +1,6 @@
-Welcome to the conlanging-solresol-austereich wiki!
+[Welcome to the conlanging-solresol-austereich wiki!](https://tbiicsapx.fandom.com/ru/wiki/Solresol_Вики)
 
-[Solresol Вuки₽Э€ДеARTZ](https://tbiicsapx.fandom.com/ru/wiki/Solresol)
+[TbIi©$A℞ ЧӨØ &](https://aibolem.github.io/TbIICSA_p_beta_Ch/) [Solresol Вuки₽Э€ДеARTZ](https://tbiicsapx.fandom.com/ru/wiki/Solresol)
 
 
 https://www.kreativekorp.com/clcr/
