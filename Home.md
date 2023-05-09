@@ -1,5 +1,7 @@
 Welcome to the conlanging-solresol-austereich wiki!
 
+[Solresol Вuки₽Э€ДеARTZ](https://tbiicsapx.fandom.com/ru/wiki/Solresol)
+
 
 https://www.kreativekorp.com/clcr/
 
