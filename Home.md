@@ -1,5 +1,7 @@
 [Welcome to the conlanging-solresol-austereich wiki!](https://tbiicsapx.fandom.com/ru/wiki/Solresol_Вики)
 
+[Vudeo Solresol Cardiffelectric](https://my.mail.ru/mail/cardiffelectric/video/solresol/5.html)
+
 [TbIi©$A℞ ЧӨØ &](https://aibolem.github.io/TbIICSA_p_beta_Ch/) 
 ____[Solresol Вuки₽Э€ДеARTZ](https://tbiicsapx.fandom.com/ru/wiki/Solresol)
 
