@@ -1,3 +1,5 @@
+to learn closely https://github.com/eliseduverdier/solresol/tree/main in future maybe integrate
+
 [Welcome to the conlanging-solresol-austereich wiki!](https://tbiicsapx.fandom.com/ru/wiki/Solresol_Вики)
 
 [Vudeo Solresol Cardiffelectric](https://my.mail.ru/mail/cardiffelectric/video/solresol/5.html)
