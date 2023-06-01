@@ -1,4 +1,4 @@
-to learn closely https://github.com/eliseduverdier/solresol/tree/main in future maybe integrate
+to learn closely https://github.com/eliseduverdier/solresol/tree/main in future maybe integrate reverse translator
 
 [Welcome to the conlanging-solresol-austereich wiki!](https://tbiicsapx.fandom.com/ru/wiki/Solresol_Вики)
 
