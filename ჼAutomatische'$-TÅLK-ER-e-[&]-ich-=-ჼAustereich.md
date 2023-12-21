@@ -38,6 +38,8 @@ choose language of your speech engine voice
 
 exemple: https://aibolem.github.io/conlanging-solresol-austereich/Sumeruli/SUMERIAN.html 
 
+exemple II: https://barionleg.github.io/db/asia/mps/mps46.html
+
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/42b9c0a1-dc16-4a58-9a59-268d3078bcd8)
 
 Play, pause, stoppa hellst
