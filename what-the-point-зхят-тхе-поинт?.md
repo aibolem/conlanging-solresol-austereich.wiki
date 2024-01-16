@@ -87,7 +87,7 @@ Celular automata image exemle
 
 ![IMG_0208](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/f6873994-d931-42b4-8e64-5e76e29199df)
 
-
+ბაღები გინდათ, ხოლო ბალღები და ბაღნები nix? კაი, მე თქვენს დედობრივ ინსტიქტს არ ვეძებ, თუ გრძნობ რომ რეპოსიტორშა ხარ და გაინტერესებს ის რაც მე რაღას წელავ არღანს?
 
 
 
