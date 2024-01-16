@@ -26,6 +26,8 @@ CSS grid & CSS greed что общего?
 
 [Björn Borg (brand)](https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg_(brand))
 
+![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/dbd6617f-555f-4532-8a40-486ad91b8260)
+
 моя упрямось ... 
 
 плюсь БА₽ина чутка ... пекечуа ... 
