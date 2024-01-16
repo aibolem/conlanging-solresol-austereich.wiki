@@ -66,3 +66,16 @@ _ ვიდრე ის ხელში აიღებს ჩემს რე�
 *რეალობას и не только саболаер ...
 
 მოკლედ გაერკვას ქვითინი უყვარს, ქეთინო ტ., თუ ჩემი ქვირითი ©вантурад?
+
+Layout composition as a React component (SurviveJS)
+
+![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/d2d9f6d7-0c72-417a-933e-4735d9a5b056)
+
+https://github.com/aibolem/atomic-layout
+
+ჰოდა ჯერ თუ ჩემი ერიცუნი უნდა აქ უნდა მოვიდეს ... ჯერ არ შემხვედრია ქალი ვისაც დაუწუნია ... 
+
+ჼიJANgურს კი შემდაგ ვასწავლი ourses ... 
+
+::: ::: ვეღარ გავიგე დათუა მოდის, რომ ბირთუა გახდეს თუ ურსფეხა? 
+
