@@ -79,3 +79,16 @@ https://github.com/aibolem/atomic-layout
 
 ::: ::: ვეღარ გავიგე დათუა მოდის, რომ ბირთუა გახდეს თუ ურსფეხა? 
 
+![IMG_0207](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/69d10fac-543c-4fcd-a2be-df409b0ae61e)
+
+მაშ რომელი გახდება თქვენში E©?
+
+Celular automata image exemle
+
+![IMG_0208](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/f6873994-d931-42b4-8e64-5e76e29199df)
+
+
+
+
+
+
