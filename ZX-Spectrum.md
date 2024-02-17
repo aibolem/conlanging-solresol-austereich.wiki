@@ -28,6 +28,7 @@ zx spectrum
 https://habr.com/ru/articles/410081/
 
 https://zxpress.ru/book_articles.php?id=1860
+https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_ZX_Spectrum
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/8b9cd539-ce7a-46a1-a1a2-5d521bb27326)
 
