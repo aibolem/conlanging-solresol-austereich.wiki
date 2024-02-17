@@ -23,13 +23,16 @@ https://www.youtube.com/watch?v=MKZy_d5BTZc
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/4c68b200-c02f-4784-aa4b-7f8c771b23b8)
 
-zx spectrume
+zx spectrum 
+
+https://habr.com/ru/articles/410081/
+
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/8b9cd539-ce7a-46a1-a1a2-5d521bb27326)
 
 copy programs. 
 
-https://habr.com/ru/articles/410081/
+https://zxpress.ru/book_articles.php?id=1860
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/c8823490-c409-4e78-834c-493bbc9fda4c)
 
