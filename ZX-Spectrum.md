@@ -27,12 +27,13 @@ zx spectrum
 
 https://habr.com/ru/articles/410081/
 
+https://zxpress.ru/book_articles.php?id=1860
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/8b9cd539-ce7a-46a1-a1a2-5d521bb27326)
 
 copy programs. 
 
-https://zxpress.ru/book_articles.php?id=1860
+http://zxpress.ru/book_articles.php?id=1847
 
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/c8823490-c409-4e78-834c-493bbc9fda4c)
 
