@@ -42,11 +42,13 @@ result: game in old wood holzy TV
 ![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/4073d322-9b63-41d2-9a9b-6abd928bb8b9)
 
 
-[Обзор ПО выпущенного в
+Обзор ПО выпущенного в
             Бресте в 96..97гг.
 
 
             COMPRESS COPY 128
          by "NEW" corporation'96
-            AUTHOR: VFNG/NHG](http://zxpress.ru/article.php?id=5110)
+            AUTHOR: VFNG/NHG 
+
+http://zxpress.ru/article.php?id=5110
 
