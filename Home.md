@@ -1,3 +1,10 @@
+https://github.com/aibolem/conlanging-solresol-austereich
+
+https://aibolem.github.io/conlanging-solresol-austereich/solresol/madelines_renderer.html
+
+![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/15147659-3fe0-49dc-9609-ec04a89caf9a)
+
+
 to learn closely https://github.com/eliseduverdier/solresol/tree/main in future maybe integrate reverse translator
 
 [Welcome to the conlanging-solresol-austereich wiki!](https://tbiicsapx.fandom.com/ru/wiki/Solresol_Вики)
