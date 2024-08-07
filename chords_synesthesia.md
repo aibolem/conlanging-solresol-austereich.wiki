@@ -1,3 +1,12 @@
+[Welcome to the chords_synesthesia wiki!
+](https://github.com/barionleg/chords_synesthesia/wiki/)
+
+https://barionleg.github.io/chords_synesthesia/
+
 https://github.com/barionleg/chords_synesthesia
 
-![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/761c46a9-2147-4018-b0ef-9ea2877b6f31)
+![image](https://github.com/user-attachments/assets/f741a2fc-08b5-408e-be23-fa8f14127cfa)
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/c60e1aff-c69b-44cf-8c83-eb66e36b8830)
+
+chords_synesthesia
