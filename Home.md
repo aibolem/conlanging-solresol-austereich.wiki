@@ -314,3 +314,6 @@ qra	qrb	qrc	[qrd](https://en.wikipedia.org/wiki/Romanid)	[qre](http://linguifex.
 Download CLCR Data
 [CSV](https://www.kreativekorp.com/clcr/csv.php)
 [JSON](https://www.kreativekorp.com/clcr/json.php)
+
+
+https://wiki.xxiivv.com/site/solresol.html
