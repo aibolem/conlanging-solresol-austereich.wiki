@@ -320,3 +320,9 @@ https://wiki.xxiivv.com/site/solresol.html
 
 
 https://synesthete.ircn.jp/home
+
+https://songmz.github.io/notebook_nicechord/13-solresol如何用音符来讲话
+
+![image](https://github.com/user-attachments/assets/86e08f6a-3a18-4857-b425-13429118bb13)
+
+
