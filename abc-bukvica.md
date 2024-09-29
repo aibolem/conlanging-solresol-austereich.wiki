@@ -106,9 +106,10 @@
 </td>
 <td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ӕ</span>
 </td></tr></tbody></table>
+<style data-mw-deduplicate="TemplateStyles:r116578005">.mw-parser-output .script-cyrillic{font-family:Calibri,"Linux Libertine","Lucida Sans Unicode","Noto Sans"}</style>
 <table class="wikitable" width="280" style="aspect-ratio: 1 / 1; text-align: center;">
 <tbody><tr>
-<td style="background-color:#FBFFCC;"><span class="script-cyrillic">А</span><style data-mw-deduplicate="TemplateStyles:r116578005">.mw-parser-output .script-cyrillic{font-family:Calibri,"Linux Libertine","Lucida Sans Unicode","Noto Sans"}</style>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">А</span><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r116578005">
 </td>
 <td style="background-color:#F1FAFF;"><span class="script-cyrillic">Б</span><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r116578005">
 </td>
