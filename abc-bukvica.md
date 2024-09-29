@@ -1,6 +1,4 @@
-https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica-2/
-
-# БУКВИЦА
+# [БУКВИЦА](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica/)
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
@@ -340,6 +338,8 @@ CSS свойство :first-letter позволяет обойтись без л
 }`
 
 
+[open wiki articles about 🔤 Буквица
+](https://ru.wikipedia.org/wiki/Буквица_(криптолингвистика)))
 
 
 
