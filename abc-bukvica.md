@@ -2,8 +2,12 @@
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
+## [Введение в книгА .pdf 📚 ](https://aibolem.github.io/conlanging-solresol-austereich/bukvica/dropcapmakerbukvica.pdf)
+
 ![image](https://github.com/user-attachments/assets/33f004c5-08a4-404a-8b5d-1978a685ab76)
 
+## [техника кодирования: CODEPEN БУКВИЦА 
+](https://codepen.io/barionleg/full/bGXVeoz)
 
 <div role="complementary" class="ts-Врезка tright" style="">
 <div class="ts-Врезка-содержание">
