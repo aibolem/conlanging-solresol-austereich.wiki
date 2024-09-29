@@ -341,6 +341,13 @@ CSS свойство :first-letter позволяет обойтись без л
 [open wiki articles about 🔤 Буквица
 ](https://ru.wikipedia.org/wiki/Буквица_(криптолингвистика)))
 
+# [Вставка буквицы d'вÅ℞Д Microbsöcher Reference for WindowS & MAC](https://support.microsoft.com/ru-ru/office/вставка-буквицы-817fd19f-40fe-4b73-95e8-f3c0f5e01278)
+
+На рисунке ниже показаны варианты размещения буквицы.
+
+![image](https://github.com/user-attachments/assets/aa195b7a-0863-4861-99ad-5ffb843f8380)
+
+![image](https://github.com/user-attachments/assets/c82e3713-bcc2-4657-94e7-95427b620bc8)
 
 
 2024.09.29.  15:01 ☀ SunDay 
