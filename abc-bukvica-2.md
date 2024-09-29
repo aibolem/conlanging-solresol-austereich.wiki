@@ -1,3 +1,9 @@
+https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica-2/
+
+https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
+
+
+
 <div role="complementary" class="ts-Врезка tright" style="">
 <div class="ts-Врезка-содержание">
 <table class="wikitable" width="280" style="aspect-ratio: 1 / 1; text-align: center;">
