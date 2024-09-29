@@ -236,3 +236,10 @@ https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
 ![image](https://github.com/user-attachments/assets/c1ff039c-6b3c-4d92-8d69-5cf06dfeaa53)
  
+# [UNICODE](https://aibolem.github.io/unicodes/unicode.html#x0400)  
+
+![image](https://github.com/user-attachments/assets/1bbf8aac-e8f2-4b1d-bb1a-0537b8ff40b4) 
+
+## [UNICODE T-wiki:](https://github.com/aibolem/unicodes/wiki) https://github.com/aibolem/unicodes/wiki
+
+2024.09.29.  15:01 ☀ SunDay 
