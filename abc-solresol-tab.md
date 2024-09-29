@@ -3,7 +3,8 @@ https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-solresol/
 
 https://aibolem.github.io/conlanging-solresol-austereich/solresol/solresoltable.html
 
-![image](https://github.com/user-attachments/assets/70edcf3c-7c26-488e-b01c-7d2c4d45596d)
+![image](https://github.com/user-attachments/assets/0e7aab57-0be4-4513-b235-23f0341df7c1)
+![image](https://github.com/user-attachments/assets/85b8d84b-904d-422e-b1a0-68cf308db5ad)
 
 
 <table border='1'>
