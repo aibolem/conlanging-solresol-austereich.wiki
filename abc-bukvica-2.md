@@ -1,0 +1,218 @@
+<div role="complementary" class="ts-Врезка tright" style="">
+<div class="ts-Врезка-содержание">
+<table class="wikitable" width="280" style="aspect-ratio: 1 / 1; text-align: center;">
+<tbody><tr>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">А</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Б</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">В</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Г</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Д</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Е</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">E</span>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ж</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѕ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ꙁ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">И</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">І</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ї</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ꙉ</span>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">К</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Л</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">М</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Н</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">О</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">П</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Р</span>
+</td></tr>
+<tr>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">С</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Т</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">У</span>
+</td>
+<td style="background-color:#F7CADA;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ꙋ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ф</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Х</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѿ</span>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ц</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ч</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ш</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Щ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ъ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ꙑ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ь</span>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѣ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ю</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ꙗ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѥ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѡ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѧ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѫ</span>
+</td></tr>
+<tr>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѩ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѭ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѯ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѱ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѳ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ѵ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span lang="chu" class="script-slavonic" style="font-size: 110%; font-family: &#39;Ponomar Unicode&#39;, Ponomar, Fedorovsk, Monomakh, Menaion, BukyVede, &#39;Kliment Std&#39;, &#39;RomanCyrillic Std&#39;, &#39;Hirmos Ponomar&#39;, Dilyana, Menaion, &#39;Menaion Medieval&#39;, Lazov, Code2000, &#39;DejaVu Sans&#39;, &#39;DejaVu Serif&#39;, Code2001, FreeSans, FreeSerif, &#39;TITUS Cyberbit Basic&#39;, &#39;Charis SIL&#39;, &#39;Doulos SIL&#39;, &#39;Chrysanthi Unicode&#39;, &#39;Bitstream Cyberbit&#39;, &#39;Bitstream CyberBase&#39;, Thryomanes, &#39;Lucida Grande&#39;, &#39;Arial Unicode MS&#39;, &#39;Microsoft Sans Serif&#39;, &#39;Lucida Sans Unicode&#39;, &#39;Noto Sans&#39;;">Ӕ</span>
+</td></tr></tbody></table>
+
+<table class="wikitable" width="280" style="aspect-ratio: 1 / 1; text-align: center;">
+<tbody><tr>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">А</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Б</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">В</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Г</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Д</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ё</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">E</span>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ж</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">З</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">И</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Й</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">К</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Л</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">М</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Н</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">О</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">П</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Р</span>
+</td></tr>
+<tr>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">С</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Т</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">У</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Ф</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Х</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td></tr>
+<tr>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ц</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ч</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Ш</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Щ</span>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Ъ</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ы</span>
+</td>
+<td style="background-color:#F1FAFF;"><span class="script-cyrillic">Ь</span>
+</td></tr>
+<tr>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Ю</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Э</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background-color:#FBFFCC;"><span class="script-cyrillic">Я</span>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td></tr>
+<tr>
+<td height="36" style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td>
+<td style="background: var(--background-color-neutral, #eaecf0); color: var(--color-subtle, #54595d); vertical-align: middle; text-align: center;" class="table-na"><small><span title=""></span></small>
+</td></tr></tbody></table>
+<div class="ts-Врезка-подпись" style="">«Древлесловенская буквица» Хиневича<br /> в сравнении с русским алфавитом<sup id="cite_ref-_cdc0108a5b0d9d9c_32-0" class="reference"><a href="#cite_note-_cdc0108a5b0d9d9c-32"><span class="cite-bracket">&#91;</span>30<span class="cite-bracket">&#93;</span></a></sup><sup id="cite_ref-_ae91d629ffd524f1_33-0" class="reference"><a href="#cite_note-_ae91d629ffd524f1-33"><span class="cite-bracket">&#91;</span>31<span class="cite-bracket">&#93;</span></a></sup>.</div>
+</div>
+</div>
