@@ -4,6 +4,8 @@ https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
 ## [Введение в книгА .pdf 📚 ](https://aibolem.github.io/conlanging-solresol-austereich/bukvica/dropcapmakerbukvica.pdf)
 
+![image](https://github.com/user-attachments/assets/04ca00e6-ee4c-454d-bf8b-5d9243037248)
+
 ## [техника кодирования: CODEPEN БУКВИЦА](https://codepen.io/barionleg/full/bGXVeoz)
 
 ![image](https://github.com/user-attachments/assets/33f004c5-08a4-404a-8b5d-1978a685ab76)
