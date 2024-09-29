@@ -225,3 +225,11 @@ https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 <div class="ts-Врезка-подпись" style="">«Древлесловенская буквица» Хиневича<br /> в сравнении с русским алфавитом<sup id="cite_ref-_cdc0108a5b0d9d9c_32-0" class="reference"><a href="#cite_note-_cdc0108a5b0d9d9c-32"><span class="cite-bracket">&#91;</span>30<span class="cite-bracket">&#93;</span></a></sup><sup id="cite_ref-_ae91d629ffd524f1_33-0" class="reference"><a href="#cite_note-_ae91d629ffd524f1-33"><span class="cite-bracket">&#91;</span>31<span class="cite-bracket">&#93;</span></a></sup>.</div>
 </div>
 </div>
+
+# [CODEPEN БУКВИЦА 
+](https://codepen.io/barionleg/full/bGXVeoz)
+
+![image](https://github.com/user-attachments/assets/0911a094-dda5-44f6-9d43-c9af1da95f5b)
+
+
+
