@@ -4,6 +4,7 @@ https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-bukvica-2/
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
+![image](https://github.com/user-attachments/assets/33f004c5-08a4-404a-8b5d-1978a685ab76)
 
 
 <div role="complementary" class="ts-Врезка tright" style="">
