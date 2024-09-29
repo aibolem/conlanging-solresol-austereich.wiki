@@ -1,3 +1,11 @@
+https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-solresol/
+
+
+https://aibolem.github.io/conlanging-solresol-austereich/solresol/solresoltable.html
+
+![image](https://github.com/user-attachments/assets/70edcf3c-7c26-488e-b01c-7d2c4d45596d)
+
+
 <table border='1'>
 <tr><th colspan='6' style='text-align:center'>Modern Symmetrical Unary(7)</th></tr>
 <tr>
