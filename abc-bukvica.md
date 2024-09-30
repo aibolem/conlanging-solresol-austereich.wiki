@@ -347,7 +347,7 @@ CSS свойство :first-letter позволяет обойтись без л
 ## [open wiki articles about 🔤 Буквица
 ](https://ru.wikipedia.org/wiki/Буквица_(криптолингвистика)))
 
-## [O_with_diaeresis_(Cyrillic)](https://en.wikipedia.org/wiki/O_with_diaeresis_(Cyrillic))
+## [Broad_On](https://en.wikipedia.org/wiki/Broad_On)
 
 <html>
 <body>
