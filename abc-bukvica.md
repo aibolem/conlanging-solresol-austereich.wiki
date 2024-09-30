@@ -2,7 +2,7 @@
 
 https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
-https://barionleg.github.io/dropcap.js/dropcap-demo.html
+https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
 ## [Введение в книгА .pdf 📚 ](https://aibolem.github.io/conlanging-solresol-austereich/bukvica/dropcapmakerbukvica.pdf)
 
