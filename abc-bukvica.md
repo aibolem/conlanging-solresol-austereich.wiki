@@ -4,6 +4,11 @@ https://aibolem.github.io/conlanging-solresol-austereich/bukvica/index.html
 
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
+file:///E:/Users/XTreme.ws/Pictures/Solar%20Audio/Submarine/TexColourt.html
+
+![image](https://github.com/user-attachments/assets/f45eb2f3-7b1f-43a0-9e50-5aff757791b0)
+
+
 ## [Введение в книгА .pdf 📚 ](https://aibolem.github.io/conlanging-solresol-austereich/bukvica/dropcapmakerbukvica.pdf)
 
 ![image](https://github.com/user-attachments/assets/04ca00e6-ee4c-454d-bf8b-5d9243037248)
