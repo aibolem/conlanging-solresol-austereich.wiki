@@ -1,4 +1,4 @@
-# 1 https://github.com/aibolem/conlanging-solresol-austereich
+# 1 https://github.com/aibolem/conlanging-solresol-austereich/wiki
 
 # 2 https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg ⚠ OBS!: 🔏 dÅldRESPо²н3oOтвАРµ
 
