@@ -328,4 +328,5 @@ https://songmz.github.io/notebook_nicechord/13-solresol如何用音符来讲话
 
 ![image](https://github.com/user-attachments/assets/86e08f6a-3a18-4857-b425-13429118bb13)
 
-
+[d'bAR𒀭 SemanticDictionary_austereich Oт⋳xTENdEd
+](https://github.com/aibolem/conlanging-solresol-austereich/wiki/d'bAR%F0%92%80%AD_conlanging%E2%80%90solresol%E2%80%90austereich)
