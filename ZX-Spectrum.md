@@ -1,5 +1,10 @@
 ZX Spectrum - Демонстрация загрузки игры
 
+https://zxaaa.net/ftp.html
+
+![image](https://github.com/user-attachments/assets/d083ed1f-50e2-48e7-b66a-ec3ad92e822e)
+
+
 https://bomb-music.ru/tracks/ZX+Spectrum+–+Загрузка+игры/
 
 https://www.youtube.com/watch?v=MKZy_d5BTZc
