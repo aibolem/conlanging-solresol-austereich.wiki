@@ -60,3 +60,6 @@ result: game in old wood holzy TV
 
 http://zxpress.ru/article.php?id=5110
 
+https://bulba.untergrund.net/vortex_e.htm
+
+![image](https://github.com/user-attachments/assets/0bfff147-cb62-4dc0-be33-44a3bc324bfd)
