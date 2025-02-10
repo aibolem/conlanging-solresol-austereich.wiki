@@ -1,4 +1,7 @@
-# [Welcome to the barionleg eosolrelabits wiki!](https://github.com/barionleg/eosolrelabits/wiki)
+# [Welcome to the barionleg eosolrelabits wiki!](https://github.com/aibolem/conlanging-solresol-austereich/wiki/eo‐solre‐la‐bits/)
+
+
+https://github.com/barionleg/eosolrelabits/wiki
 
 ## barionleg eosolrelabits
 
