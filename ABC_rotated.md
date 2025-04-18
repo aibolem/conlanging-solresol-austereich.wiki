@@ -22,3 +22,7 @@ Rotated small cap			ᴐ		ⱻ	ⅎ	𝼂	(ʜ)	(ɪ)	ɾ[[2]](https://en.wikipedia.org
 Rotated capital	Ɐ		Ɔ		Ǝ	Ⅎ	⅁*	(H)	(I)		Ʞ	Ꞁ	ꟽ[[b]](https://en.wikipedia.org/wiki/Rotated_letter#cite_note-4)	(N)	(O)	Ԁ			(S)	Ʇ	Ո	Ʌ		(X)	Ꟛ	(Z)
 Fraser	ꓯ	ꓭ	ꓛ	ꓷ	ꓱ	ꓞ	ꓨ			ꓩ	ꓘ	ꓶ				ꓒ		ꓤ		ꓕ	ꓵ	ꓥ			𑾰	
 *The Unicode character ⅁ is specified as [sans-serif](https://en.wikipedia.org/wiki/Sans-serif), as are ⅂ and ⅄.
+
+ckode:
+
+gist: https://gist.github.com/barionleg/2c5e9d0bf253a6e33c3e199877000cda
