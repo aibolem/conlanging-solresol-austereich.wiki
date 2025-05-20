@@ -20,6 +20,16 @@ ____[Solresol Вuки₽Э€ДеARTZ](https://tbiicsapx.fandom.com/ru/wiki/Solr
 
 https://www.kreativekorp.com/clcr/
 
+https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solresol_II/comparot/525%20main.html
+
+![image](https://github.com/user-attachments/assets/b4cbe18b-d54a-4d89-99f9-376b8c5884ec)
+
+https://aibolem.github.io/conlanging-solresol-austereich/bARdo/ladosi_ru.html
+
+![image](https://github.com/user-attachments/assets/6daff90b-435a-4a30-b5b3-b1871d31a804)
+![image](https://github.com/user-attachments/assets/dda549ad-d339-4519-8cad-2f31d8fa262d)
+
+
 <html>
 <body>
 <!--StartFragment--><h1 style="margin: 18px 0px; padding: 0px; font-family: Futura, Helvetica, sans-serif; font-weight: bold; font-size: 28px; color: rgb(0, 0, 0); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">ConLang Code Registry</h1><p style="margin: 16px 0px; padding: 0px; color: rgb(0, 0, 0); font-family: Helvetica, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">The ConLang Code Registry (CLCR) is a project led by Rebecca Bettencourt to assign ISO-639-3 codes out of the "reserved for local use" area (qaa-qtz) to constructed languages.</p><h2 id="sil" style="margin: 18px 0px; padding: 0px; font-family: Futura, Helvetica, sans-serif; font-weight: bold; font-size: 24px; color: rgb(0, 0, 0); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Constructed Languages with ISO-639-3 Codes</h2><p style="margin: 16px 0px; padding: 0px; color: rgb(0, 0, 0); font-family: Helvetica, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">The following constructed languages already have official ISO-639-3 codes and will therefore not be included in the CLCR.</p>
