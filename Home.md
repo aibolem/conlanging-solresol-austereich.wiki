@@ -1,6 +1,6 @@
-# 1 https://github.com/aibolem/conlanging-solresol-austereich/wiki
+# [Welcome to Conlanging-Solresol-Austereich wiki](https://github.com/aibolem/conlanging-solresol-austereich/wiki)
 
-# 2 https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg ⚠ OBS!: 🔏 dÅldRESPо²н3oOтвАРµ
+###### one mre true c.჻: https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg ⚠ OBS!: 🔏 dÅldRESPо²н3oOтвАРµ
 
 
 https://aibolem.github.io/conlanging-solresol-austereich/solresol/madelines_renderer.html
