@@ -1,4 +1,4 @@
-Частотность
+[Частотность](https://github.com/aibolem/conlanging-solresol-austereich/wiki/4ACTOTHOCTb)
 
 https://ru.wikipedia.org/wiki/Частотность
 
