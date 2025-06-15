@@ -1,3 +1,6 @@
+[Welcome to the Color_Alphabet_Converter wiki!](https://github.com/barionleg/Color_Alphabet_Converter/wiki/Home/)
+
+
 https://github.com/barionleg/Color_Alphabet_Converter
 
 https://barionleg.github.io/Color_Alphabet_Converter/ColorAlphabetConverter.html
