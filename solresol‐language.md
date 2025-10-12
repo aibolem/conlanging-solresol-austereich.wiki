@@ -1,5 +1,14 @@
 [Welcome to the solresol-language wiki!](https://github.com/composarc/solresol-language/wiki/Home/)
 
+https://composarc.github.io/solresol-language/index.html
+
+10% zoom
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f28e595b-ae22-40ee-ac76-fb6fe8bdc927" />
+
+https://composarc.github.io/solresol-language/lessonvocab.html#
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/09366dee-a268-4702-a05f-0bc0f3e786c9" />
 
 
 
