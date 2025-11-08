@@ -1,5 +1,5 @@
 [Welcome to the kruk 🔤  wiki!
-](https://github.com/barionleg/kruk/wiki/_new)
+](https://github.com/barionleg/kruk/wiki/)
 
 https://barionleg.github.io/kruk/
 
