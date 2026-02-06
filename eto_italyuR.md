@@ -8,6 +8,10 @@
 <img width="200" height="236" alt="image" src="https://github.com/user-attachments/assets/cda2d93c-dbff-4d49-846b-bc267e76d713" />
 
 
+<img width="200" height="237" alt="italyµR" src="https://github.com/user-attachments/assets/aa2afb68-2fe4-4b3a-a572-c69f03f526c6" />
+
+
+
 ЕÐэй-ЯR   [163055](https://www.pochtov.ru/gorod/arhangelskayaoblast/novayazemlyarayon.html)
 eð3эü_ЯR*
 
