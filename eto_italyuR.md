@@ -2,7 +2,7 @@
 
 # [ЭЄтØ_iTALიЯRµ](https://github.com/aibolem/conlanging-solresol-austereich/wiki/eto_italyuR)
 
-<img width="508" height="236" alt="image" src="https://github.com/user-attachments/assets/22ad177f-fa03-4eec-bbbd-4c680110cdc3" />
+<img width="302" height="364" alt="image" src="https://github.com/user-attachments/assets/be2d62f0-60ae-4585-9ce1-399f05cabd37" />
 
 
 <img width="200" height="236" alt="image" src="https://github.com/user-attachments/assets/cda2d93c-dbff-4d49-846b-bc267e76d713" />
