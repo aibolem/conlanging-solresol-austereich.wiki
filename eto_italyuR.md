@@ -1,6 +1,6 @@
-[ЕТА_ДВ_ITALYЯR](https://github.com/aibolem/conlanging-solresol-austereich/wiki/ЭЄтØ_iTALიЯRµ/)
+[ЕТА_ДВ_ITALYЯR](https://github.com/aibolem/conlanging-solresol-austereich/wiki/eto_italyuR)
 
-# ЭЄтØ_iTALიЯRµ
+# [ЭЄтØ_iTALიЯRµ](https://github.com/aibolem/conlanging-solresol-austereich/wiki/eto_italyuR)
 
 <img width="508" height="236" alt="image" src="https://github.com/user-attachments/assets/22ad177f-fa03-4eec-bbbd-4c680110cdc3" />
 
