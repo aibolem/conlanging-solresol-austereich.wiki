@@ -8,6 +8,8 @@ https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
 file:///E:/Users/XTreme.ws/Pictures/Solar%20Audio/Submarine/TexColourt.html
 
+provisoriskt plats:  H:\Users\B2\Pictures\Solar Audio\Submarine_work
+
 ![image](https://github.com/user-attachments/assets/f45eb2f3-7b1f-43a0-9e50-5aff757791b0)
 
 
