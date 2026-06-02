@@ -1,5 +1,7 @@
 # [Welcome to Conlanging-Solresol-Austereich wiki](https://github.com/aibolem/conlanging-solresol-austereich/wiki)
 
+## it is a not only a few lifes work, but conceptual united with some different repositorys, because to presentate unity of everything & how it all arrived here by only one symbol by SPECTRunn (SPECTRum, by it's symbols $₽€©т℞uჼჼ) ...
+
 ###### one mre true c.჻: https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg ⚠ OBS!: 🔏 dÅldRESPо²н3oOтвАРµ
 
 
