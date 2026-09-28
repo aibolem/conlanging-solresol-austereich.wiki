@@ -1,5 +1,10 @@
 # [Welcome to Conlanging-Solresol-Austereich wiki](https://github.com/aibolem/conlanging-solresol-austereich/wiki)
 
+# Colors are adjusted by [chords_synesthesia](https://barionleg.github.io/chords_synesthesia/) Newtonian Color Scheme ©1700 (sience year 1700):
+
+[<img width="499" height="98" alt="image" src="https://github.com/user-attachments/assets/2e481618-efd8-4bed-9774-a1e776ac9cdf" />
+](https://barionleg.github.io/chords_synesthesia/)
+
 ## it is a not only a few lifes work, but conceptual united with some different repositorys, because to presentate unity of everything & how it all arrived here by only one symbol by SPECTRunn (SPECTRum, by it's symbols $₽€©т℞uჼჼ) ...
 
 ###### one mre true c.჻: https://github.com/aibolem/Astronomy_solresol_Austereich_bArionleg ⚠ OBS!: 🔏 dÅldRESPо²н3oOтвАРµ
