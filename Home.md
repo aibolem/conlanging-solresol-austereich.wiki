@@ -1,6 +1,6 @@
 # [Welcome to Conlanging-Solresol-Austereich wiki](https://github.com/aibolem/conlanging-solresol-austereich/wiki)
 
-# Colors are adjusted by [chords_synesthesia](https://barionleg.github.io/chords_synesthesia/) Newtonian Color Scheme ©1700 (sience year 1700):
+# Colors are adjusted by [chords_synesthesia](https://barionleg.github.io/chords_synesthesia/) Newtonian Color Scheme ©1704 (sience year 1704):
 
 [<img width="499" height="98" alt="image" src="https://github.com/user-attachments/assets/2e481618-efd8-4bed-9774-a1e776ac9cdf" />
 ](https://barionleg.github.io/chords_synesthesia/)
